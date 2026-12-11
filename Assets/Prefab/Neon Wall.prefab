@@ -226,10 +226,10 @@ MonoBehaviour:
   - {fileID: 1653971022998632121}
   - {fileID: 0}
   - {fileID: 0}
-  minVisibleTime: 1
-  maxVisibleTime: 3
-  minInvisibleTime: 1
-  maxInvisibleTime: 3
+  minVisibleTime: 1.2
+  maxVisibleTime: 1.8
+  minInvisibleTime: 3.5
+  maxInvisibleTime: 4.5
 --- !u!1 &6792257479176350902
 GameObject:
   m_ObjectHideFlags: 0
